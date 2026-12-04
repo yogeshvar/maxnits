@@ -32,7 +32,7 @@ Both overlays are just windows owned by a small background daemon process — qu
 ### Homebrew
 
 ```sh
-brew tap yogeshvar/maxnits
+brew tap yogeshvar/tap
 brew install maxnits
 ```
 
