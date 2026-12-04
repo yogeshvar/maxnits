@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download MaxNits</title>
+<meta name="description" content="Install MaxNits with Homebrew or download the app for macOS 13 and later.">
+<link rel="canonical" href="https://maxnits.vercel.app/download">
+<meta name="theme-color" content="#0b2557">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MaxNits">
+<meta property="og:title" content="Download MaxNits"><meta property="og:description" content="Install MaxNits with Homebrew or download the app for macOS 13 and later.">
+<meta property="og:url" content="https://maxnits.vercel.app/download"><meta property="og:image" content="https://maxnits.vercel.app/assets/og.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://maxnits.vercel.app/assets/og.png">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+<link rel="preload" href="/assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('maxnits-site-theme')||(matchMedia('(prefers-color-scheme: light)').matches?'paper':'print');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><a class="brand" href="/index.html" aria-label="MaxNits home"><img src="/assets/icon.png" alt="" width="30" height="30">MaxNits</a>
+<nav aria-label="Main"><ul><li><a href="/download.html" aria-current="page">Download</a></li><li><a href="/support.html">Support</a></li><li><a href="/changelog.html">Changelog</a></li><li><a href="https://github.com/yogeshvar/maxnits">GitHub</a></li></ul></nav>
+<button class="iconbtn" type="button" data-theme-toggle aria-label="Switch theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></header>
+<main id="main" class="page"><div class="wrap">
+<h1>Download MaxNits</h1>
+<p class="lede">Version 0.2.0, for macOS 13 Ventura or later, Apple Silicon and Intel. Free and open source.</p>
+<div class="prose">
+
+<h2>With Homebrew</h2>
+<p>This installs MaxNits.app in Applications and adds the <code>maxnits</code> command.</p>
+<div class="install"><code>brew install --cask yogeshvar/tap/maxnits</code><button type="button" data-copy="brew install --cask yogeshvar/tap/maxnits">Copy</button></div>
+<p>Already have the old <code>maxnits</code> formula? Run <code>brew uninstall maxnits</code> first.</p>
+
+<h2>Or download the app</h2>
+<p><a class="btn solid" href="https://github.com/yogeshvar/maxnits/releases/latest/download/MaxNits-0.2.0.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>MaxNits-0.2.0.zip</a></p>
+<p>Unzip it and drag MaxNits.app to your Applications folder. Every version is on <a href="https://github.com/yogeshvar/maxnits/releases">GitHub Releases</a>.</p>
+
+<h2>The first launch</h2>
+<p>MaxNits is signed but not notarized by Apple, so macOS asks you to confirm the first time:</p>
+<ol>
+<li><b>macOS 15 or later:</b> open MaxNits once, then go to System Settings › Privacy &amp; Security and click <b>Open Anyway</b>.</li>
+<li><b>macOS 13 or 14:</b> right-click MaxNits.app and choose <b>Open</b>.</li>
+</ol>
+<p>Or, in Terminal:</p>
+<pre><code>xattr -dr com.apple.quarantine /Applications/MaxNits.app</code></pre>
+<p>Then click the sun in your menu bar and turn on <b>Boost Brightness</b>. To start MaxNits every time you log in, turn on <b>Launch at Login</b> in the same menu.</p>
+
+<h2>Build it yourself</h2>
+<p>With the Xcode Command Line Tools installed:</p>
+<pre><code>git clone https://github.com/yogeshvar/maxnits.git
+cd maxnits
+make run</code></pre>
+
+<h2>Uninstall</h2>
+<pre><code>brew uninstall --cask --zap maxnits</code></pre>
+<p>Or quit MaxNits from its menu, delete the app, and remove <code>~/Library/Application Support/MaxNits</code>.</p>
+
+</div>
+</div></main>
+<footer class="foot"><div class="wrap">
+<p>MaxNits 0.2.0 · Free and open source under the MIT license · by <a href="https://github.com/yogeshvar">Yogeshvar</a></p>
+<ul><li><a href="/download.html">Download</a></li><li><a href="/support.html">Support</a></li><li><a href="/changelog.html">Changelog</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="https://github.com/yogeshvar/maxnits">Source</a></li><li><a href="https://pullshelf.vercel.app">Also by me: Pullshelf</a></li></ul>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

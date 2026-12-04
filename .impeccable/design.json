@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:37:37.824989+00:00",
+  "title": "Design System: MaxNits",
+  "extensions": {
+    "colorMeta": {
+      "prussian": {
+        "role": "primary",
+        "displayName": "Prussian",
+        "tonalRamp": [
+          "#030d22",
+          "#071a3f",
+          "#0b2557",
+          "#123a7a",
+          "#1d4f9a",
+          "#4a74b8",
+          "#9fb4dc",
+          "#e3ebf7"
+        ]
+      },
+      "prussian-night": {
+        "role": "primary",
+        "displayName": "Prussian Night",
+        "tonalRamp": [
+          "#030d22",
+          "#071a3f",
+          "#0b2557",
+          "#123a7a",
+          "#1d4f9a",
+          "#4a74b8",
+          "#9fb4dc",
+          "#e3ebf7"
+        ]
+      },
+      "prussian-lift": {
+        "role": "primary",
+        "displayName": "Prussian Lift",
+        "tonalRamp": [
+          "#030d22",
+          "#071a3f",
+          "#0b2557",
+          "#123a7a",
+          "#1d4f9a",
+          "#4a74b8",
+          "#9fb4dc",
+          "#e3ebf7"
+        ]
+      },
+      "prussian-deep": {
+        "role": "primary",
+        "displayName": "Prussian Deep",
+        "tonalRamp": [
+          "#030d22",
+          "#071a3f",
+          "#0b2557",
+          "#123a7a",
+          "#1d4f9a",
+          "#4a74b8",
+          "#9fb4dc",
+          "#e3ebf7"
+        ]
+      },
+      "sun-gold": {
+        "role": "secondary",
+        "displayName": "Sun-Gold",
+        "tonalRamp": [
+          "#3d2a05",
+          "#6b4a0c",
+          "#a87318",
+          "#e0a12c",
+          "#ffc85a",
+          "#ffd88a",
+          "#ffe8bb",
+          "#fff6e3"
+        ]
+      },
+      "sun-gold-deep": {
+        "role": "secondary",
+        "displayName": "Deep Sun-Gold",
+        "tonalRamp": [
+          "#3d2a05",
+          "#6b4a0c",
+          "#a87318",
+          "#e0a12c",
+          "#ffc85a",
+          "#ffd88a",
+          "#ffe8bb",
+          "#fff6e3"
+        ]
+      },
+      "exposed-white": {
+        "role": "neutral",
+        "displayName": "Exposed White",
+        "tonalRamp": [
+          "#2e2a1f",
+          "#5a5441",
+          "#8a8268",
+          "#b8ae8f",
+          "#e9e2cb",
+          "#f3efe1",
+          "#f6f4ea",
+          "#fdfcf7"
+        ]
+      },
+      "print-ink-soft": {
+        "role": "neutral",
+        "displayName": "Print Ink Soft",
+        "tonalRamp": [
+          "#030d22",
+          "#071a3f",
+          "#0b2557",
+          "#123a7a",
+          "#1d4f9a",
+          "#4a74b8",
+          "#9fb4dc",
+          "#e3ebf7"
+        ]
+      },
+      "print-ink-faint": {
+        "role": "neutral",
+        "displayName": "Print Ink Faint",
+        "tonalRamp": [
+          "#030d22",
+          "#071a3f",
+          "#0b2557",
+          "#123a7a",
+          "#1d4f9a",
+          "#4a74b8",
+          "#9fb4dc",
+          "#e3ebf7"
+        ]
+      },
+      "print-rule": {
+        "role": "neutral",
+        "displayName": "Print Rule",
+        "canonical": "rgba(246, 244, 234, .22)"
+      },
+      "print-code-bg": {
+        "role": "neutral",
+        "displayName": "Print Code Well",
+        "canonical": "rgba(7, 26, 63, .4)"
+      },
+      "cream-paper": {
+        "role": "neutral",
+        "displayName": "Cream Paper",
+        "tonalRamp": [
+          "#2e2a1f",
+          "#5a5441",
+          "#8a8268",
+          "#b8ae8f",
+          "#e9e2cb",
+          "#f3efe1",
+          "#f6f4ea",
+          "#fdfcf7"
+        ]
+      },
+      "ferric-cream": {
+        "role": "neutral",
+        "displayName": "Ferric Cream",
+        "tonalRamp": [
+          "#2e2a1f",
+          "#5a5441",
+          "#8a8268",
+          "#b8ae8f",
+          "#e9e2cb",
+          "#f3efe1",
+          "#f6f4ea",
+          "#fdfcf7"
+        ]
+      },
+      "paper-highlight": {
+        "role": "neutral",
+        "displayName": "Paper Highlight",
+        "tonalRamp": [
+          "#2e2a1f",
+          "#5a5441",
+          "#8a8268",
+          "#b8ae8f",
+          "#e9e2cb",
+          "#f3efe1",
+          "#f6f4ea",
+          "#fdfcf7"
+        ]
+      },
+      "paper-ink-soft": {
+        "role": "neutral",
+        "displayName": "Paper Ink Soft",
+        "tonalRamp": [
+          "#030d22",
+          "#071a3f",
+          "#0b2557",
+          "#123a7a",
+          "#1d4f9a",
+          "#4a74b8",
+          "#9fb4dc",
+          "#e3ebf7"
+        ]
+      },
+      "paper-ink-faint": {
+        "role": "neutral",
+        "displayName": "Paper Ink Faint",
+        "tonalRamp": [
+          "#030d22",
+          "#071a3f",
+          "#0b2557",
+          "#123a7a",
+          "#1d4f9a",
+          "#4a74b8",
+          "#9fb4dc",
+          "#e3ebf7"
+        ]
+      },
+      "paper-rule": {
+        "role": "neutral",
+        "displayName": "Paper Rule",
+        "canonical": "rgba(11, 37, 87, .22)"
+      },
+      "paper-code-bg": {
+        "role": "neutral",
+        "displayName": "Paper Code Well",
+        "canonical": "rgba(11, 37, 87, .08)"
+      }
+    },
+    "themes": {
+      "print": {
+        "ground": "prussian",
+        "ground-2": "prussian-night",
+        "ground-3": "prussian-lift",
+        "ink": "exposed-white",
+        "ink-2": "print-ink-soft",
+        "ink-3": "print-ink-faint",
+        "rule": "print-rule",
+        "code-bg": "print-code-bg",
+        "mottle-opacity": 0.5,
+        "default": true
+      },
+      "paper": {
+        "ground": "cream-paper",
+        "ground-2": "ferric-cream",
+        "ground-3": "paper-highlight",
+        "ink": "prussian-night",
+        "ink-2": "paper-ink-soft",
+        "ink-3": "paper-ink-faint",
+        "rule": "paper-rule",
+        "code-bg": "paper-code-bg",
+        "mottle-opacity": 0.22
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline only; inner-page h1 uses clamp(2.6rem, 6vw, 4.5rem)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headlines, balanced wrap."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Figure captions, safety facts, subheads."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Nits values on test-strip steps and Battery Guard levels; tabular figures."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Paragraph under a headline, soft ink."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text; prose capped at 44rem."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Nav links, facts lines, strip captions, notes."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Install command, terminal, inline code."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "ON / OFF / PAUSED state tags."
+      }
+    },
+    "shadows": [
+      {
+        "name": "depicted-menu",
+        "value": "0 18px 40px rgba(0,0,0,.45), 0 2px 6px rgba(0,0,0,.3)",
+        "purpose": "Only the drawn macOS menu (paper theme: 0 18px 40px rgba(0,0,0,.16), 0 2px 6px rgba(0,0,0,.12))."
+      },
+      {
+        "name": "slider-thumb",
+        "value": "0 2px 8px rgba(0,0,0,.35)",
+        "purpose": "The Boost slider thumb, the one control that sits on the sheet."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "The single ease-out curve for every transition."
+      },
+      {
+        "name": "exposure-bloom",
+        "value": "600ms",
+        "purpose": "Screen filter, glare and test-strip step changes as --exposure moves."
+      },
+      {
+        "name": "develop",
+        "value": "900ms",
+        "purpose": "Sections developing into view from opacity .25, blur 2px, translateY 10px."
+      },
+      {
+        "name": "control",
+        "value": "250ms",
+        "purpose": "Button fill and colour inversions."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "none",
+        "purpose": "prefers-reduced-motion snaps: no reveal, no filter transitions, no smooth scroll."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "nav-collapse",
+        "value": "640px"
+      },
+      {
+        "name": "strip-stack",
+        "value": "720px"
+      },
+      {
+        "name": "grids-stack",
+        "value": "820px"
+      },
+      {
+        "name": "hero-stack",
+        "value": "900px"
+      }
+    ],
+    "texture": {
+      "name": "chemical-mottling",
+      "value": "feTurbulence fractalNoise baseFrequency .012 .02, 3 octaves, on body::before, position fixed, background-size cover, no-repeat, mix-blend-mode multiply",
+      "purpose": "The one texture layer; opacity from the theme's mottle-opacity."
+    },
+    "signature": {
+      "name": "exposure",
+      "property": "--exposure",
+      "range": "0 to 1 (600 to 1000 nits)",
+      "drivenBy": "hero Boost range input",
+      "drives": [
+        "depicted screen brightness/contrast filter",
+        "glare overlay opacity",
+        "nits readout and ON/OFF state tag",
+        "slider gold fill",
+        "test strip: nearest step lit with gold outline and tag, steps above unexposed"
+      ]
+    }
+  },
+  "components": [
+    {
+      "name": "Solid Button",
+      "kind": "button",
+      "refersTo": "button-solid",
+      "description": "Primary action (Download). Ink pill; hover inverts to outline.",
+      "html": "<a class=\"ds-btn-solid\" href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v11M7 10.5l5 5 5-5M5 20h14\"/></svg>Download for Mac</a>",
+      "css": ".ds-btn-solid{display:inline-flex;align-items:center;gap:.55rem;min-height:46px;padding:.7rem 1.25rem;border-radius:999px;border:1.5px solid var(--ink,#f6f4ea);background:var(--ink,#f6f4ea);color:var(--ground,#123a7a);font:600 1rem/1 Hanken,system-ui,sans-serif;text-decoration:none;transition:background .25s cubic-bezier(.16,1,.3,1),color .25s cubic-bezier(.16,1,.3,1),transform .25s cubic-bezier(.16,1,.3,1)}.ds-btn-solid svg{width:18px;height:18px}.ds-btn-solid:hover{background:transparent;color:var(--ink,#f6f4ea)}.ds-btn-solid:active{transform:translateY(1px)}.ds-btn-solid:focus-visible{outline:2px solid #ffc85a;outline-offset:3px}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary action (Source on GitHub). Hover fills with ink.",
+      "html": "<a class=\"ds-btn-outline\" href=\"#\">Source on GitHub</a>",
+      "css": ".ds-btn-outline{display:inline-flex;align-items:center;gap:.55rem;min-height:46px;padding:.7rem 1.25rem;border-radius:999px;border:1.5px solid var(--ink,#f6f4ea);background:transparent;color:var(--ink,#f6f4ea);font:600 1rem/1 Hanken,system-ui,sans-serif;text-decoration:none;transition:background .25s cubic-bezier(.16,1,.3,1),color .25s cubic-bezier(.16,1,.3,1)}.ds-btn-outline:hover{background:var(--ink,#f6f4ea);color:var(--ground,#123a7a)}.ds-btn-outline:active{transform:translateY(1px)}.ds-btn-outline:focus-visible{outline:2px solid #ffc85a;outline-offset:3px}"
+    },
+    {
+      "name": "Install Command",
+      "kind": "input",
+      "refersTo": "install-command",
+      "description": "Copyable Homebrew command in a code well with a full-height Copy segment.",
+      "html": "<div class=\"ds-install\"><code>brew install --cask yogeshvar/tap/maxnits</code><button type=\"button\">Copy</button></div>",
+      "css": ".ds-install{display:flex;align-items:stretch;max-width:36rem;border:1px solid var(--rule,rgba(246,244,234,.22));border-radius:12px;background:var(--code-bg,rgba(7,26,63,.4));overflow:hidden;color:var(--ink,#f6f4ea)}.ds-install code{flex:1;min-width:0;padding:.85rem 1rem;font:400 .95rem/1.5 'Atkinson Mono',ui-monospace,monospace;overflow-wrap:anywhere}.ds-install code::before{content:'$ ';color:var(--ink-3,#9fb4dc)}.ds-install button{appearance:none;border:0;border-left:1px solid var(--rule,rgba(246,244,234,.22));background:transparent;color:inherit;font:600 .9rem/1 Hanken,system-ui,sans-serif;padding:0 1.1rem;min-width:5.5rem;cursor:pointer;transition:background .2s}.ds-install button:hover{background:var(--rule,rgba(246,244,234,.22))}.ds-install button:focus-visible{outline:2px solid #ffc85a;outline-offset:-2px}"
+    },
+    {
+      "name": "State Tag",
+      "kind": "chip",
+      "refersTo": "state-tag",
+      "description": "Mono pill for OFF / PAUSED; fills with sun-gold when on.",
+      "html": "<span class=\"ds-tag\">OFF</span> <span class=\"ds-tag ds-tag-on\">ON</span>",
+      "css": ".ds-tag{display:inline-block;padding:.18rem .5rem;border-radius:999px;font:700 .72rem/1 'Atkinson Mono',ui-monospace,monospace;letter-spacing:.06em;border:1px solid var(--rule,rgba(246,244,234,.22));color:var(--ink-3,#9fb4dc)}.ds-tag-on{background:#ffc85a;border-color:#ffc85a;color:#071a3f}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Hairline-ruled top row: brand, caption links with tick separators, borderless theme toggle.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-brand\" href=\"#\">MaxNits</a><ul><li><a href=\"#\" aria-current=\"page\">Download</a></li><li><a href=\"#\">Support</a></li><li><a href=\"#\">Changelog</a></li><li><a href=\"#\">GitHub</a></li></ul><button class=\"ds-toggle\" type=\"button\" aria-label=\"Switch theme\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 3.5a8.5 8.5 0 0 1 0 17z\" fill=\"currentColor\"/></svg></button></header>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:1.5rem;padding:1rem 0 .8rem;border-bottom:1px solid var(--rule,rgba(246,244,234,.22));color:var(--ink,#f6f4ea)}.ds-brand{font:700 1.15rem/1 Bricolage,'Avenir Next',system-ui,sans-serif;letter-spacing:-.02em;text-decoration:none;color:inherit}.ds-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0 0 0 auto;padding:0;font:400 .88rem/1.6 Hanken,system-ui,sans-serif}.ds-nav li+li::before{content:'';display:inline-block;width:1px;height:.7em;margin-right:1.4rem;background:var(--rule,rgba(246,244,234,.22));vertical-align:-.05em}.ds-nav ul a{color:var(--ink-2,#c9d6ef);text-decoration:none}.ds-nav ul a:hover,.ds-nav ul a[aria-current=page]{color:var(--ink,#f6f4ea);text-decoration:underline;text-decoration-color:#ffc85a;text-decoration-thickness:2px;text-underline-offset:.22em}.ds-toggle{appearance:none;background:none;border:0;color:var(--ink-2,#c9d6ef);width:38px;height:38px;display:grid;place-items:center;cursor:pointer}.ds-toggle svg{width:18px;height:18px}.ds-toggle:hover{color:var(--ink,#f6f4ea)}.ds-toggle:focus-visible{outline:2px solid #ffc85a;outline-offset:3px;border-radius:3px}"
+    },
+    {
+      "name": "Boost Slider",
+      "kind": "custom",
+      "refersTo": "exposure",
+      "description": "The signature control: sets --exposure 0..1; gold fill to the thumb, mono nits readout with state tag.",
+      "html": "<div class=\"ds-exposure\" style=\"--exposure:.55\"><label for=\"ds-x\">Boost</label><input id=\"ds-x\" type=\"range\" min=\"0\" max=\"100\" value=\"55\"><span class=\"ds-readout\">~820 nits</span></div>",
+      "css": ".ds-exposure{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:1rem;color:var(--ink,#f6f4ea);font:600 1rem/1.6 Hanken,system-ui,sans-serif}.ds-exposure input{-webkit-appearance:none;appearance:none;width:100%;height:36px;background:transparent;cursor:pointer}.ds-exposure input::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,#ffc85a 0 calc(var(--exposure) * 100%),var(--rule,rgba(246,244,234,.22)) 0)}.ds-exposure input::-moz-range-track{height:6px;border-radius:3px;background:var(--rule,rgba(246,244,234,.22))}.ds-exposure input::-moz-range-progress{height:6px;border-radius:3px;background:#ffc85a}.ds-exposure input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-10px;border-radius:50%;background:#f6f4ea;border:3px solid #ffc85a;box-shadow:0 2px 8px rgba(0,0,0,.35)}.ds-exposure input::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#f6f4ea;border:3px solid #ffc85a}.ds-exposure input:focus-visible{outline:none}.ds-exposure input:focus-visible::-webkit-slider-thumb{outline:2px solid #ffc85a;outline-offset:3px}.ds-readout{font:600 1.05rem/1 'Atkinson Mono',ui-monospace,monospace;font-variant-numeric:tabular-nums}"
+    },
+    {
+      "name": "Test Strip",
+      "kind": "custom",
+      "refersTo": "exposure",
+      "description": "Five-step exposure strip, 600 to 1000 nits; the step nearest --exposure is lit gold, steps above stay unexposed.",
+      "html": "<div class=\"ds-strip\"><div class=\"ds-step\" style=\"background:#b9c0c9\"><b>600</b><span>macOS limit</span></div><div class=\"ds-step\" style=\"background:#cdd3da\"><b>700</b><span>25%</span></div><div class=\"ds-step ds-lit\" style=\"background:#dfe3e8\"><b>800</b><span>50%</span></div><div class=\"ds-step ds-under\"><b>900</b><span>75%</span></div><div class=\"ds-step ds-under\"><b>1000</b><span>100%</span></div></div>",
+      "css": ".ds-strip{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--rule,rgba(246,244,234,.22));border-radius:4px;overflow:hidden}.ds-step{min-height:8rem;padding:1rem;display:flex;flex-direction:column;justify-content:space-between;color:#071a3f;transition:background .6s cubic-bezier(.16,1,.3,1),color .6s cubic-bezier(.16,1,.3,1)}.ds-step b{font:700 1.6rem/1 Bricolage,system-ui,sans-serif;letter-spacing:-.03em;font-variant-numeric:tabular-nums}.ds-step span{font:600 .85rem/1.3 Hanken,system-ui,sans-serif}.ds-lit{outline:3px solid #ffc85a;outline-offset:-3px}.ds-under{background:transparent!important;color:var(--ink-3,#9fb4dc)}.ds-under+.ds-under{border-left:1px dashed var(--rule,rgba(246,244,234,.22))}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Sun-Print",
+    "overview": "The site is a cyanotype sheet. In the default theme the visitor is looking at the exposed print: a full-bleed Prussian-blue ground with everything that caught the light rendered in exposed white. The light theme is the same sheet before exposure: cream paper printed in blue ink. Brightness is the product, so light is the material: one Boost slider sets a single `--exposure` value, and the hero screen, the readout and the test strip all develop from it.\n\nThe system is flat and printerly. Depth comes from alternating blue sheets joined by torn deckle edges, from hairline rules in the ink's own colour, and from a single fixed layer of chemical mottling, never from glow or lift. Type is a confident grotesque display (Bricolage) over a quiet humanist body (Hanken), with a monospace (Atkinson Mono) for commands, readouts and state tags. Sun-gold is the one warm note on the sheet, and it means the boost is on.\n\nThe world refuses the dark-glow Mac-utility hero with a floating screenshot. The MacBook appears as a flat silhouette laid on the sheet, not as a lit product render.",
+    "keyCharacteristics": [
+      "Full-bleed Prussian-blue sheets (print) or cream paper (paper), joined by deckled edges.",
+      "One warm colour, sun-gold, carrying the \"boost on\" state.",
+      "One control, the Boost slider, drives `--exposure`, and the page follows it.",
+      "Hairline rules and tick separators instead of boxes and cards.",
+      "Slow, ease-out developing motion (600 to 900ms); never bounces; reduced motion snaps."
+    ],
+    "rules": [
+      {
+        "name": "The Two Inks Rule",
+        "body": "Every surface is either the blue sheet or the white/cream that light exposed on it. Secondary text and rules are tints of the ink, never a third hue. The theme switch swaps the role of ground and ink and keeps the same structure.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sun Means On Rule",
+        "body": "Sun-gold appears only where light is on or where the user's attention is: the boost state (slider fill, ON tags, meters, lit step) and the interaction highlights (focus ring, selection, current-page underline). It is never used in illustrations, figures, icons, backgrounds or section accents. When the boost is off, the lit step's outline falls back to faint ink.",
+        "section": "colors"
+      },
+      {
+        "name": "The Working Mono Rule",
+        "body": "Mono is for things the user types or reads off the instrument (commands, nits, state). It is never used for decorative headings or section labels.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Sheet Rule",
+        "body": "Nothing on the sheet floats. Shadows belong only to depicted macOS objects and the slider thumb; sections, cards, buttons and figures stay flat.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** set every surface as the blue sheet or the paper, with text and rules as tints of the one ink.",
+      "**Do** reserve sun-gold for the boost-on state and the interaction highlights (focus, selection, current page).",
+      "**Do** let a single value (`--exposure`) drive anything that shows brightness, and animate it with the 600ms ease-out bloom.",
+      "**Do** join alternating sheets with the deckle edge, and divide content with hairlines and 1.5px ink rules instead of boxes.",
+      "**Do** set commands, nits values and state tags in the mono with tabular figures."
+    ],
+    "donts": [
+      "**Don't** put gold in figures, icons, illustrations, backgrounds or decorative accents.",
+      "**Don't** add glow, halos or floating shadows to sections, buttons or figures; only depicted macOS objects and the slider thumb cast shadows.",
+      "**Don't** set the hero as a dark-glow screenshot of a floating product render.",
+      "**Don't** tile the mottling or add a second texture layer.",
+      "**Don't** introduce a third hue for secondary text or rules."
+    ]
+  },
+  "openGaps": [
+    "Photograms (hero MacBook, mechanism figures) are hard-edged flat fills, not true white-on-blue silhouettes with soft exposure edges.",
+    "The contract's 'MaxNits' caption block at the top of the hero's left column is not built.",
+    "Brushed sensitiser borders are not built.",
+    "Detector cramped-padding hits on .sec and .faq are confirmed false positives (zero horizontal padding is the full-bleed sheet; inset comes from .wrap)."
+  ]
+}

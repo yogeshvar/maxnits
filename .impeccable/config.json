@@ -1,0 +1,32 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "docs/404.html",
+          "docs/changelog.html",
+          "docs/download.html",
+          "docs/index.html",
+          "docs/privacy.html",
+          "docs/support.html"
+        ],
+        "createdAt": "2026-12-04T04:22:07.963Z",
+        "reason": "Agent: shared site.css paper-theme menu shadow uses ink #0b2557 at 18px/2px offset; dark theme shadow is near-black. Not a halo. Linked CSS makes every page report it."
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/download.html",
+          "docs/index.html"
+        ],
+        "createdAt": "2026-12-04T04:22:07.975Z",
+        "reason": "Agent: install command has .85rem padding on the code; Copy is a full-height segment. Section copy sits in .wrap, inset by the gutter; .sec keeps horizontal padding at 0 so the sheet stays full-bleed. FAQ summary already has 1.15rem under the rule."
+      }
+    ]
+  }
+}

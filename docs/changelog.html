@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MaxNits changelog</title>
+<meta name="description" content="What changed in each MaxNits release.">
+<link rel="canonical" href="https://maxnits.vercel.app/changelog">
+<meta name="theme-color" content="#0b2557">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MaxNits">
+<meta property="og:title" content="MaxNits changelog"><meta property="og:description" content="What changed in each MaxNits release.">
+<meta property="og:url" content="https://maxnits.vercel.app/changelog"><meta property="og:image" content="https://maxnits.vercel.app/assets/og.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://maxnits.vercel.app/assets/og.png">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+<link rel="preload" href="/assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('maxnits-site-theme')||(matchMedia('(prefers-color-scheme: light)').matches?'paper':'print');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><a class="brand" href="/index.html" aria-label="MaxNits home"><img src="/assets/icon.png" alt="" width="30" height="30">MaxNits</a>
+<nav aria-label="Main"><ul><li><a href="/download.html">Download</a></li><li><a href="/support.html">Support</a></li><li><a href="/changelog.html" aria-current="page">Changelog</a></li><li><a href="https://github.com/yogeshvar/maxnits">GitHub</a></li></ul></nav>
+<button class="iconbtn" type="button" data-theme-toggle aria-label="Switch theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></header>
+<main id="main" class="page"><div class="wrap">
+<h1>Changelog</h1>
+<p class="lede">Every MaxNits release, newest first.</p>
+<div class="prose">
+
+<article class="release"><header><h2>0.2.0</h2><time datetime="2026-12-04">December 2026</time><span class="state">LATEST</span></header>
+<ul>
+<li>MaxNits is a menu bar app now: a sun icon with the Boost switch (⌘B), a slider with a live percentage, Launch at Login and the HUD setting.</li>
+<li>New Battery Guard, on by default: limits the boost on battery (50%), pauses it below 20% or in Low Power Mode, and restores your level when you plug in.</li>
+<li>The <code>maxnits</code> command controls the running app. New: <code>maxnits guard on|off</code> and <code>maxnits icon show|hide</code>; clearer replies.</li>
+<li>App icon, and a universal build for Apple Silicon and Intel.</li>
+<li>Install with <code>brew install --cask yogeshvar/tap/maxnits</code>. This replaces the old Homebrew formula, which built from source.</li>
+</ul></article>
+<article class="release"><header><h2>0.1.0</h2><time datetime="2026-07-20">July 2026</time></header>
+<ul>
+<li>First release: a background daemon and the <code>maxnits</code> command (<code>on</code>, <code>off</code>, <code>set</code>, <code>up</code>, <code>down</code>, <code>status</code>).</li>
+<li>Center-screen HUD when the level changes.</li>
+<li>Start at login with <code>maxnits enable-login</code>.</li>
+</ul></article>
+
+</div>
+</div></main>
+<footer class="foot"><div class="wrap">
+<p>MaxNits 0.2.0 · Free and open source under the MIT license · by <a href="https://github.com/yogeshvar">Yogeshvar</a></p>
+<ul><li><a href="/download.html">Download</a></li><li><a href="/support.html">Support</a></li><li><a href="/changelog.html">Changelog</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="https://github.com/yogeshvar/maxnits">Source</a></li><li><a href="https://pullshelf.vercel.app">Also by me: Pullshelf</a></li></ul>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

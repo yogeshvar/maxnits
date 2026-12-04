@@ -4,7 +4,8 @@ import AppKit
 struct MaxNitsApp {
     @MainActor
     static func main() {
-        let arguments = Array(CommandLine.arguments.dropFirst())
+        // Finder/LaunchServices may pass a -psn_… argument; it isn't a command.
+        let arguments = Array(CommandLine.arguments.dropFirst()).filter { !$0.hasPrefix("-psn_") }
 
         // `maxnits --status` prints EDR info for each display and exits.
         // Useful for checking whether a display can actually go above SDR brightness.
@@ -50,6 +51,11 @@ struct MaxNitsApp {
         }
 
         guard let first = arguments.first else {
+            // Opening MaxNits.app again while it runs: just bring the menu bar icon back.
+            if IPCClient.isDaemonRunning() {
+                _ = IPCClient.send(.icon(true))
+                exit(0)
+            }
             Daemon.run()
         }
 

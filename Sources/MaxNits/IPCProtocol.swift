@@ -38,6 +38,8 @@ enum Command: Equatable {
     case down(Int)
     case status
     case quit
+    case batteryGuard(Bool)
+    case icon(Bool)
 
     /// Decodes a single received line (already trimmed of the trailing newline).
     init?(line: String) {
@@ -57,6 +59,12 @@ enum Command: Equatable {
             self = .down(n)
         case "STATUS": self = .status
         case "QUIT": self = .quit
+        case "GUARD":
+            guard parts.count > 1 else { return nil }
+            self = .batteryGuard(parts[1].uppercased() == "ON")
+        case "ICON":
+            guard parts.count > 1 else { return nil }
+            self = .icon(parts[1].uppercased() == "SHOW")
         default: return nil
         }
     }
@@ -71,6 +79,8 @@ enum Command: Equatable {
         case .down(let n): return "DOWN \(n)"
         case .status: return "STATUS"
         case .quit: return "QUIT"
+        case .batteryGuard(let on): return "GUARD \(on ? "ON" : "OFF")"
+        case .icon(let show): return "ICON \(show ? "SHOW" : "HIDE")"
         }
     }
 }

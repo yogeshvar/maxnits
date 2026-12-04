@@ -1,6 +1,6 @@
 import Foundation
 
-/// Manages a classic LaunchAgent plist that starts the daemon at login.
+/// Manages a classic LaunchAgent plist that starts MaxNits at login.
 /// Uses `launchctl`/`~/Library/LaunchAgents` rather than `SMAppService`,
 /// which is finicky for a build-from-source tool that doesn't necessarily
 /// live in `/Applications` or carry a Developer ID signature.
@@ -12,7 +12,11 @@ enum LoginItem {
             .appendingPathComponent("Library/LaunchAgents/\(label).plist")
     }
 
-    static func enable() -> Int32 {
+    static var isEnabled: Bool {
+        FileManager.default.fileExists(atPath: plistURL.path)
+    }
+
+    static func enable(quiet: Bool = false) -> Int32 {
         guard let exePath = Bundle.main.executablePath else {
             print("Couldn't resolve MaxNits' own executable path.")
             return 1
@@ -38,17 +42,19 @@ enum LoginItem {
             return 1
         }
 
-        let uid = getuid()
-        _ = runLaunchctl(["bootstrap", "gui/\(uid)", plistURL.path])
-        print("MaxNits will now start automatically at login.")
+        if !quiet {
+            _ = runLaunchctl(["bootstrap", "gui/\(getuid())", plistURL.path])
+        }
+        if !quiet { print("MaxNits will now start automatically at login.") }
         return 0
     }
 
-    static func disable() -> Int32 {
-        let uid = getuid()
-        _ = runLaunchctl(["bootout", "gui/\(uid)/\(label)"])
+    static func disable(quiet: Bool = false) -> Int32 {
+        if !quiet {   // from the menu, MaxNits itself may be the launchd job: don't stop it
+            _ = runLaunchctl(["bootout", "gui/\(getuid())/\(label)"])
+        }
         try? FileManager.default.removeItem(at: plistURL)
-        print("MaxNits will no longer start automatically at login.")
+        if !quiet { print("MaxNits will no longer start automatically at login.") }
         return 0
     }
 

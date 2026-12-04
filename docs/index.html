@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MaxNits: unlock the full brightness of your MacBook Pro</title>
+<meta name="description" content="Your MacBook Pro's XDR display can sustain 1000 nits, but macOS caps everyday use at 600. MaxNits is a free, open-source menu bar app that lifts the cap, with Battery Guard.">
+<link rel="canonical" href="https://maxnits.vercel.app/">
+<meta name="theme-color" content="#0b2557">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MaxNits">
+<meta property="og:title" content="MaxNits: unlock the full brightness of your MacBook Pro"><meta property="og:description" content="Your MacBook Pro's XDR display can sustain 1000 nits, but macOS caps everyday use at 600. MaxNits is a free, open-source menu bar app that lifts the cap, with Battery Guard.">
+<meta property="og:url" content="https://maxnits.vercel.app/"><meta property="og:image" content="https://maxnits.vercel.app/assets/og.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://maxnits.vercel.app/assets/og.png">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+<link rel="preload" href="/assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('maxnits-site-theme')||(matchMedia('(prefers-color-scheme: light)').matches?'paper':'print');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MaxNits","operatingSystem":"macOS 13+","applicationCategory":"UtilitiesApplication","description":"Menu bar app that unlocks full XDR brightness on MacBook Pro.","url":"https://maxnits.vercel.app","softwareVersion":"0.2.0","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://opensource.org/license/mit"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><a class="brand" href="/index.html" aria-label="MaxNits home"><img src="/assets/icon.png" alt="" width="30" height="30">MaxNits</a>
+<nav aria-label="Main"><ul><li><a href="/download.html">Download</a></li><li><a href="/support.html">Support</a></li><li><a href="/changelog.html">Changelog</a></li><li><a href="https://github.com/yogeshvar/maxnits">GitHub</a></li></ul></nav>
+<button class="iconbtn" type="button" data-theme-toggle aria-label="Switch theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Unlock the other <span class="n">400</span>&nbsp;nits.</h1>
+    <p class="lede">Your MacBook Pro's XDR display can sustain 1000 nits, but macOS stops everyday use at 600. MaxNits is a free menu bar app that lifts that limit, and eases off when you're on battery.</p>
+    <div class="cta"><a class="btn solid" href="/download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Download for Mac</a><a class="btn" href="https://github.com/yogeshvar/maxnits"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.84c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>Source on GitHub</a></div>
+    <div class="install"><code>brew install --cask yogeshvar/tap/maxnits</code><button type="button" data-copy="brew install --cask yogeshvar/tap/maxnits">Copy</button></div>
+    <p class="facts">Free and open source · macOS 13+ · Apple Silicon and Intel · v0.2.0</p>
+  </div>
+  <div>
+    <div class="plate" data-plate role="img" aria-label="A MacBook screen in sunlight"><svg class="photogram" viewBox="0 0 600 350" aria-hidden="true">
+  <rect class="obj" x="68" y="12" width="464" height="296" rx="20"/>
+  <rect class="screen-ink" x="77" y="21" width="446" height="278" rx="10"/>
+  <path class="obj" d="M30 316h540a6 6 0 0 1 6 6v6c0 9-9 16-20 16H44c-11 0-20-7-20-16v-6a6 6 0 0 1 6-6z"/>
+  <path class="screen-ink" d="M255 316h90v4a6 6 0 0 1-6 6h-78a6 6 0 0 1-6-6z" opacity=".55"/>
+</svg><div class="screen" aria-hidden="true"><div class="content">
+  <div class="menubar"><span>Finder</span><span>File</span><span>Edit</span><span>View</span><span class="sp"><span class="sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></span><span>Wed 2:14 PM</span></span></div>
+  <div class="doc"><b>Notes from the terrace</b><i></i><i></i><i></i><i></i><span class="pic"></span></div>
+</div><div class="glare"></div></div></div>
+    <div class="exposure">
+      <label for="exposure">Boost</label>
+      <input id="exposure" type="range" min="0" max="100" step="1" value="55" data-exposure aria-describedby="exposure-note">
+      <span class="readout"><span data-readout>~820 nits</span><span class="state" data-state>ON</span></span>
+    </div>
+    <p class="exposure-note" id="exposure-note">Drag to brighten the screen above against the glare. It's a simulation: your own display shows the real thing.</p>
+  </div>
+</div></section>
+
+<div class="deckle" aria-hidden="true"></div>
+<section class="sec alt" aria-labelledby="unlock"><div class="wrap">
+  <div class="intro develop">
+    <h2 id="unlock">The brightness is already in your screen.</h2>
+    <p>MacBook Pro 14" and 16" displays are built to hold 1000 nits all day and reach 1600 for HDR highlights. For ordinary windows, macOS stops at 600. MaxNits uses the headroom the panel already has, so text and photos stay readable by a window, on a train or outside.</p>
+  </div>
+  <div class="strip develop" role="img" aria-label="An exposure test strip from 600 to 1000 nits, following the Boost slider">
+    <div class="step"><b>600</b><span>macOS limit</span></div>
+    <div class="step"><b>700</b><span>25%</span></div>
+    <div class="step lit"><b>800</b><span>50%: the battery limit</span><em class="tag">ON</em></div>
+    <div class="step under"><b>900</b><span>75%</span></div>
+    <div class="step under"><b>1000</b><span>100%</span></div>
+  </div>
+  <div class="strip-caption"><span>Nits for everyday content, by boost level, on a 14" or 16" MacBook Pro</span><span>Approximate: the real headroom depends on your display and macOS</span></div>
+</div></section>
+<div class="deckle flip" aria-hidden="true"></div>
+
+<section class="sec" aria-labelledby="how"><div class="wrap">
+  <div class="intro develop">
+    <h2 id="how">How it works, in two windows.</h2>
+    <p>No hacks and no private frameworks. MaxNits uses the same public macOS features that HDR video uses.</p>
+  </div>
+  <div class="mech">
+    <figure class="develop">
+      <svg viewBox="0 0 420 220" aria-hidden="true">
+        <rect class="stroke" x="10" y="10" width="400" height="200" rx="14"/>
+        <rect class="dim" x="30" y="40" width="180" height="12" rx="6"/><rect class="dim" x="30" y="64" width="240" height="12" rx="6"/><rect class="dim" x="30" y="88" width="150" height="12" rx="6"/>
+        <circle class="dot" cx="384" cy="36" r="5"/>
+        <circle class="guide" cx="384" cy="36" r="13"/>
+        <path class="stroke" d="M372 50 310 150"/>
+        <text class="label" x="34" y="182">one pixel, brighter than white</text>
+      </svg>
+      <figcaption><h3>1. Switch the display into its HDR mode</h3><p>An invisible one-pixel window draws a colour brighter than white. That's enough for macOS to switch the panel into Extended Dynamic Range, the mode HDR video uses, which opens up the headroom above 600 nits.</p></figcaption>
+    </figure>
+    <figure class="develop">
+      <svg viewBox="0 0 420 220" aria-hidden="true">
+        <rect class="stroke" x="10" y="10" width="400" height="200" rx="14"/>
+        <rect class="wash" x="34" y="34" width="352" height="152" rx="8"/>
+        <rect class="bright" x="56" y="58" width="150" height="12" rx="6"/><rect class="bright" x="56" y="82" width="230" height="12" rx="6"/><rect class="bright" x="56" y="106" width="120" height="12" rx="6"/>
+        <text class="label" x="56" y="166">every pixel × 1.6, clicks pass through</text>
+      </svg>
+      <figcaption><h3>2. Multiply everything on screen</h3><p>A second, full-screen window that clicks never touch multiplies every pixel beneath it, up to what your display can actually show. You set how much with the slider; nothing ever clips past the panel's real limit.</p></figcaption>
+    </figure>
+  </div>
+  <div class="safe">
+    <div class="develop"><h3>Quit, and it's normal again</h3><p>Both effects are just windows owned by MaxNits. Quitting it, or a crash, removes them instantly.</p></div>
+    <div class="develop"><h3>macOS stays in charge</h3><p>Auto-brightness and thermal limits still apply. MaxNits works on top of whatever macOS allows at that moment.</p></div>
+    <div class="develop"><h3>Nothing leaves your Mac</h3><p>No account, no analytics, no network requests. The whole app is open source.</p></div>
+  </div>
+</div></section>
+
+<div class="deckle" aria-hidden="true"></div>
+<section class="sec alt" aria-labelledby="guard"><div class="wrap">
+  <div class="intro develop">
+    <h2 id="guard">Battery Guard watches the battery for you.</h2>
+    <p>More light costs more power. Battery Guard is on from the start: it limits the boost when you unplug, pauses it when the battery runs low, and puts your level back when you plug in again. Change the limits from the menu.</p>
+  </div>
+  <div class="guard develop">
+    <div><p class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v5M15 3v5M6.5 8h11v3.5a5.5 5.5 0 0 1-11 0V8zM12 17v4"/></svg>Plugged in</p><div class="meter"><i class="w80"></i></div><p class="lvl">80%<small class="on">ON</small></p><p>Your level, exactly as you set it.</p></div>
+    <div><p class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="17" height="10" rx="2.5"/><path d="M21.5 10.5v3"/><rect x="5" y="9.5" width="7" height="5" rx="1" fill="currentColor" stroke="none"/></svg>On battery</p><div class="meter"><i class="w50"></i></div><p class="lvl">50%<small class="on">ON</small></p><p>Limited to 50% by default. Choose 25%, 50%, 75% or no limit.</p></div>
+    <div><p class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="17" height="10" rx="2.5"/><path d="M21.5 10.5v3"/><rect x="5" y="9.5" width="2.5" height="5" rx="1" fill="currentColor" stroke="none"/></svg>Below 20%, or Low Power Mode</p><div class="meter off"><i></i></div><p class="lvl">0%<small>PAUSED</small></p><p>Paused until you charge. The threshold can be 10%, 20% or 30%.</p></div>
+  </div>
+</div></section>
+<div class="deckle flip" aria-hidden="true"></div>
+
+<section class="sec" aria-labelledby="control"><div class="wrap">
+  <div class="intro develop">
+    <h2 id="control">One sun in the menu bar. One command in the terminal.</h2>
+    <p>Click the sun for the switch and a slider. If you live in the terminal, <code>maxnits</code> controls the same running app, so the two never disagree.</p>
+  </div>
+  <div class="controls">
+    <div class="develop">
+      <p class="menubar-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>MaxNits in your menu bar</p>
+      <div class="menu" role="img" aria-label="The MaxNits menu: Boost Brightness on, a slider at 70%, Battery Guard, Launch at Login, Show Brightness HUD">
+        <div class="row muted">Boosting Built-in Retina Display (1.6x headroom)</div>
+        <div class="row muted">Battery Guard on (50% max on battery)</div>
+        <hr>
+        <div class="row"><span class="chk"><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5"/></svg></span>Boost Brightness<kbd>⌘B</kbd></div>
+        <div class="slide"><span class="track"></span><span>70%</span></div>
+        <hr>
+        <div class="row hl"><span class="chk"></span>Battery Guard<span class="arr"><svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></span></div>
+        <div class="row"><span class="chk"></span>Launch at Login</div>
+        <div class="row"><span class="chk"><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5"/></svg></span>Show Brightness HUD</div>
+        <div class="row"><span class="chk"></span>Hide Menu Bar Icon</div>
+        <hr>
+        <div class="row"><span class="chk"></span>Quit MaxNits<kbd>⌘Q</kbd></div>
+      </div>
+      <p class="note">Drawn from the app's real menu.</p>
+    </div>
+    <div class="develop">
+<pre class="term" aria-label="Example terminal session"><span class="p">$ </span>maxnits set 70
+<span class="o">Boost on, 70%</span>
+<span class="p">$ </span>maxnits status
+<span class="o">Boost on, 70%
+Boosting Built-in Retina Display (1.6x headroom)
+Battery Guard on (50% max on battery)</span>
+<span class="p">$ </span>maxnits up 10      <span class="c"># or: down, on, off</span>
+<span class="p">$ </span>maxnits guard off  <span class="c"># Battery Guard</span>
+<span class="p">$ </span>maxnits enable-login</pre>
+      <p class="note">Every command is in <a href="https://github.com/yogeshvar/maxnits#usage">the README</a>. <code>maxnits --status</code> shows how much headroom your display has.</p>
+    </div>
+  </div>
+</div></section>
+
+<div class="deckle" aria-hidden="true"></div>
+<section class="sec alt" aria-labelledby="faq"><div class="wrap">
+  <h2 id="faq" class="develop">Questions</h2>
+  <div class="faq">
+    <details><summary>Which Macs does it work on?</summary><div><p>It works best on Liquid Retina XDR displays: MacBook Pro 14" and 16" with M1 Pro or M1 Max and every model since, and the Pro Display XDR. Some other displays that support EDR get a smaller boost; recent MacBook Airs report about 2x headroom. It needs macOS 13 Ventura or later and runs natively on Apple Silicon and Intel.</p><p>To see what your display offers, run <code>maxnits --status</code> after installing.</p></div></details>
+    <details><summary>Is it safe for my display?</summary><div><p>MaxNits only uses brightness the panel is designed to produce: XDR displays are rated for 1000 nits sustained. macOS keeps its own thermal and brightness protections, and MaxNits works within them. Quitting the app returns the display to normal immediately.</p><p>Brighter does mean more heat and power use, which is why Battery Guard exists.</p></div></details>
+    <details><summary>How much battery does it use?</summary><div><p>More than leaving it off: a screen at 1000 nits draws noticeably more power than at 600. With Battery Guard's defaults the boost is capped at 50% on battery and paused below 20% or in Low Power Mode, and you can change both limits.</p></div></details>
+    <details><summary>Why does macOS block it the first time I open it?</summary><div><p>MaxNits is signed but not notarized by Apple, because notarization requires a paid developer account. On macOS 15 and later, try to open it once, then open System Settings › Privacy &amp; Security and click <b>Open Anyway</b>. On macOS 13 and 14, right-click MaxNits.app and choose <b>Open</b>. The source is public, so you can also build it yourself.</p></div></details>
+    <details><summary>Does it change how HDR videos look?</summary><div><p>While the boost is on, HDR content has less headroom left to stand out from everything else. Turn the boost off (⌘B in the menu, or <code>maxnits off</code>) when you watch HDR.</p></div></details>
+    <details><summary>Is it really free?</summary><div><p>Yes. MaxNits is MIT licensed, with no purchase, subscription, account or tracking. The technique was pioneered by BrightIntosh; MaxNits is an independent implementation built from scratch.</p></div></details>
+  </div>
+</div></section>
+<div class="deckle flip" aria-hidden="true"></div>
+
+<section class="sec close" aria-labelledby="get"><div class="wrap develop">
+  <img class="sunmark" src="/assets/icon.png" alt="" width="88" height="88">
+  <h2 id="get">Bring your screen up to the light.</h2>
+  <p>Install with Homebrew, or download the app and drag it to Applications.</p>
+  <div class="install"><code>brew install --cask yogeshvar/tap/maxnits</code><button type="button" data-copy="brew install --cask yogeshvar/tap/maxnits">Copy</button></div>
+  <div class="cta"><a class="btn solid" href="/download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Download MaxNits 0.2.0</a></div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<p>MaxNits 0.2.0 · Free and open source under the MIT license · by <a href="https://github.com/yogeshvar">Yogeshvar</a></p>
+<ul><li><a href="/download.html">Download</a></li><li><a href="/support.html">Support</a></li><li><a href="/changelog.html">Changelog</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="https://github.com/yogeshvar/maxnits">Source</a></li><li><a href="https://pullshelf.vercel.app">Also by me: Pullshelf</a></li></ul>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

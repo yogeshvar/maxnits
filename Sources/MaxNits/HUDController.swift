@@ -59,7 +59,7 @@ final class HUDController {
         show(symbol: "sun.min", text: "Boost Off")
     }
 
-    private func show(symbol: String, text: String) {
+    func show(symbol: String, text: String) {
         let config = NSImage.SymbolConfiguration(pointSize: 58, weight: .regular)
         iconView.image = NSImage(systemSymbolName: symbol, accessibilityDescription: text)?
             .withSymbolConfiguration(config)
